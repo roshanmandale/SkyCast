@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "165594630890",
+    "project_id": "skycast-19f61",
+    "storage_bucket": "skycast-19f61.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:165594630890:android:130b4a63e0ac7a40ffa593",
+        "android_client_info": {
+          "package_name": "com.zeroxapp.weatherapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIREmiCWq6eP3QIhIDd34ls9JzPW8TQdc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
